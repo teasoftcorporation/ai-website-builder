@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://teasoftcorporation.github.io/ai-website-builder/sitemap.xml
